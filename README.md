@@ -105,4 +105,4 @@ mvn spring-boot:run
 
 **Max**
 
-GitHub: https://github.com/maheshdixit6458-bitthis
+GitHub: https://github.com/maheshdixit6458-bit
